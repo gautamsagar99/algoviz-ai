@@ -1,0 +1,5 @@
+{
+  "name": "AlgoViz AI",
+  "description": "An Android-styled, Material Design data structure and algorithm visualizer powered by Gemini AI for real-time explanations.",
+  "requestFramePermissions": []
+}
